@@ -1,0 +1,43 @@
+<!DOCTYPE html><html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TechRemote Solutions</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 0; background: #0f172a; color: #e2e8f0; }
+    header { background: #1e293b; padding: 20px; text-align: center; }
+    header h1 { margin: 0; color: #38bdf8; }
+    nav { background: #020617; padding: 10px; text-align: center; }
+    nav a { color: #e2e8f0; margin: 0 15px; text-decoration: none; }
+    section { padding: 40px; }
+    .card { background: #1e293b; padding: 20px; border-radius: 10px; margin-bottom: 20px; }
+    footer { background: #020617; text-align: center; padding: 20px; }
+  </style>
+</head>
+<body><header>
+  <h1>TechRemote Solutions</h1>
+  <p><strong>"Soluciones rápidas sin salir de casa"</strong></p>
+</header><nav>
+  <a href="#servicios">Servicios</a>
+  <a href="#direccion">Dirección</a>
+  <a href="#contacto">Contacto</a>
+</nav><section>
+  <div class="card">
+    <h2>¿Quiénes somos?</h2>
+    <p>Somos una empresa especializada en soporte técnico y mantenimiento a distancia, ofreciendo soluciones rápidas, seguras y eficientes para computadoras, laptops y dispositivos móviles.</p>
+  </div>
+</section><section id="servicios">
+  <div class="card">
+    <h2>Servicios</h2>
+    <ul>
+      <li>Reparación remota de computadoras</li>
+      <li>Eliminación de virus y malware</li>
+      <li>Optimización del sistema</li>
+      <li>Instalación de software</li>
+      <li>Soporte técnico 24/7</li>
+    </ul>
+  </div>
+</section><section id="direccion">
+  <div class="card">
+    <h2>Dirección</h2>
+    <p>Av. Tecnología #123, Ciudad Ju
